@@ -1,0 +1,6 @@
+{
+  "name": "Basketball Overdrive Remastered",
+  "description": "A two-player wobbly stickman basketball game. One button per player jumps, grabs, shoots with a timing meter and blocks shots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
